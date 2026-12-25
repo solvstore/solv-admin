@@ -1,15 +1,15 @@
 {
-  "name": "SÖLV إدارة",
-  "short_name": "SÖLV إدارة",
-  "description": "لوحة إدارة متجر SÖLV: القطع، الطلبات، العروض والإعدادات.",
+  "name": "SOLV OWNER",
+  "short_name": "SOLV OWNER",
+  "description": "مركز تحكم متجر SÖLV: الطلبات، المنتجات، التحليلات والإعدادات.",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "theme_color": "#0B1B2E",
-  "background_color": "#FFFFFF",
+  "theme_color": "#101114",
+  "background_color": "#101114",
   "icons": [
     {
       "src": "./icons/admin-icon-192.png",
